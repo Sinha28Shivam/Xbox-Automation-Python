@@ -17,6 +17,7 @@ python console.py run "Press A on the dashboard and confirm the screen changes"
 | [docs/ADDING_SCENARIOS.md](docs/ADDING_SCENARIOS.md) | Adding a test of a console screen/menu (YAML only) |
 | [docs/ADDING_GAMEPLAY.md](docs/ADDING_GAMEPLAY.md) | Adding a new game to play, or changing how a game is played |
 | [docs/FLOW.md](docs/FLOW.md) | How a run travels through files and functions - order, routing, artifacts |
+| [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) | Screen-recording walkthrough script: which file and function to show, and what to say |
 | [docs/OPERATIONS.md](docs/OPERATIONS.md) | Running tests on the rig, reading results, troubleshooting |
 | [SECURITY.md](SECURITY.md) | Secrets, data sent to the LLM, prompt injection, hardware safety |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
